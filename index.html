@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>OM-D FPL Venezuela</title>
+<style>
+body {
+  margin:0;
+  background:#0b1320;
+}
+
+.wrapper {
+  display:flex;
+  justify-content:center;
+  padding:20px;
+}
+
+.container {
+  position:relative;
+  width:1000px;
+}
+
+.bg {
+  width:100%;
+}
+
+.f {
+  position:absolute;
+  font-family:"Courier New", monospace;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* CALIBRACIÓN REAL */
+
+.callsign { top:265px; left:445px; }
+
+.rules { top:265px; left:610px; }
+
+.wake { top:265px; left:725px; }
+
+.acft { top:330px; left:445px; }
+
+.equip { top:330px; left:760px; }
+
+.dep { top:380px; left:210px; }
+
+.time { top:380px; left:355px; }
+
+.speed { top:435px; left:210px; }
+
+.level { top:435px; left:360px; }
+
+.route {
+  top:435px;
+  left:500px;
+  width:420px;
+}
+
+.dest { top:505px; left:210px; }
+
+.eet { top:505px; left:360px; }
+
+.other {
+  top:585px;
+  left:210px;
+  width:650px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+  <div class="container">
+
+    <img src="venezuela-template.png" class="bg"/>
+
+    <span class="f callsign">OM001</span>
+    <span class="f rules">I G</span>
+    <span class="f wake">L</span>
+    <span class="f acft">R182</span>
+    <span class="f equip">SD/C</span>
+
+    <span class="f dep">SVMI</span>
+    <span class="f time">1200</span>
+
+    <span class="f speed">N0150</span>
+    <span class="f level">FL100</span>
+
+    <span class="f route">
+      MIQ A315 ATONO G427 KOTUL PBL W15 VAL
+    </span>
+
+    <span class="f dest">SVVA</span>
+    <span class="f eet">0042</span>
+
+    <span class="f other">
+      PBN/A1B2C2 NAV/GPS REG/YV553T EET/SVZM0015 OPR/OM-D
+    </span>
+
+  </div>
+</div>
+
+</body>
+</html>
